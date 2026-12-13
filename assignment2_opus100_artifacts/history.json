@@ -1,0 +1,70 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.407540327531552,
+      "val_loss": 4.863267549136791,
+      "seconds": 96.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.291490964799732,
+      "val_loss": 4.2351365116188395,
+      "seconds": 99.7
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.6565168966240393,
+      "val_loss": 3.7662713837539314,
+      "seconds": 99.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.1258978066138003,
+      "val_loss": 3.474445351743232,
+      "seconds": 98.9
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.7367669930736733,
+      "val_loss": 3.310956657093958,
+      "seconds": 99.3
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.443011110531328,
+      "val_loss": 3.2660378408322934,
+      "seconds": 99.9
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.1936182400323734,
+      "val_loss": 3.258302263024692,
+      "seconds": 99.2
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.9734107357981625,
+      "val_loss": 3.315158583017763,
+      "seconds": 99.3
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.764824836699918,
+      "val_loss": 3.421744594308239,
+      "seconds": 100.1
+    }
+  ],
+  "budget": {
+    "train_pairs_retained": 49567,
+    "batch_size": 32,
+    "optimizer": "AdamW(lr=3e-4, weight_decay=0.01), constant LR, grad-norm clip 1.0",
+    "max_epochs": 10,
+    "epochs_run": 9,
+    "optimizer_steps": 13941,
+    "supervised_tokens_per_epoch": 803027,
+    "best_epoch": 7,
+    "best_val_loss": 3.2583,
+    "train_minutes": 14.9
+  }
+}

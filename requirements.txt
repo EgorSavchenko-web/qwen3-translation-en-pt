@@ -1,0 +1,7 @@
+torch>=2.6,<3
+datasets>=3,<5
+tokenizers>=0.21,<1
+sacrebleu>=2.5,<3
+tqdm>=4.66,<5
+matplotlib>=3.9,<4
+jupyterlab>=4,<5

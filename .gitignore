@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.cache/
+cache*/
+*.pt
+*.pth
+*.safetensors
+T.npy
+assets/
+outputs/
